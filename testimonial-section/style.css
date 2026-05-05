@@ -1,0 +1,50 @@
+ body {
+     background-color: #005f5f;
+ }
+
+ h1 {
+     text-align: center;
+     padding-bottom: 50px;
+     color: white;
+ }
+
+ p {
+     color: gray;
+     font-style: italic;
+     line-height: 1.5s;
+ }
+
+ .container {
+     display: flex;
+     justify-content: center;
+     gap: 110px;
+     text-align: center;
+ }
+
+ .card {
+     box-shadow: 0px 2px 11px 0px;
+     ;
+     width: 280px;
+     padding: 10px;
+     border-radius: 10%;
+     cursor: pointer;
+     background-color: #eaf6f6;
+ }
+
+ .card:hover {
+     transition: 0.5s;
+     transform: scale(1.1);
+ }
+
+ img {
+     width: 90px;
+     height: 90px;
+     object-fit: cover;
+     border-radius: 50%;
+
+ }
+
+ .stars {
+     font-size: 20px;
+     color: goldenrod;
+ }

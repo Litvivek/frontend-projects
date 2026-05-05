@@ -1,0 +1,28 @@
+ul {
+    display: flex;
+    /* justify-content: center; */
+    align-items: center;
+    list-style: none;
+    background-color: rgb(135, 135, 241);
+    margin: 0px 0px;
+    gap: 30px;
+    padding: 2px 50px;
+}
+
+.logo {
+    margin-right: auto;
+}
+
+nav img {
+    width: 40px;
+    border-radius: 20px;
+}
+
+.item {
+    cursor: pointer;
+}
+
+.item:hover {
+    color: yellow;
+    transition: 0.3s;
+}
